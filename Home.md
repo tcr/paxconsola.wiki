@@ -1,8 +1,10 @@
-Pax Consola support a Forth-like programming language "Pax" for writing game logic. It's a minimal AOT-compiled language that consists of a data stack, a return stack, and a memory-addressible space for variables.
+Pax Consola supports a Forth-like programming language "Pax" for writing game logic. It's a minimal AOT-compiled language that consists of a data stack, a return stack, and a memory-addressible space for variables.
+
+## Programming Basics
 
 1. `4 6 +` pushes the values `[4, 6]` to the data stack. The function `+` will pop the top two values to the data stack, and push their added value. The data stack is now `[10]`.
 2. `1 2 r> 3 + r<` pushes the values `[1, 2]` to the data stack. We then pop the top of the data stack *to the return stack*. The return stack is an alternate stack that must always be reset by the end of a function. We then push the value `3` to the stack and perform `+`. The data stack is now `[4]`. We can finally pop the return stack, removing all items from it, and push the value to the data stack, which is now `[4, 2]`.
-3. `variable myvar` declares a global 16-bit value `myvar. `: mydup myvar ! myvar @ myvar @ ;` declares a function "mydup" that writes the top of the data stack to this variable, then loads the value, then loads it again. This is equivalent to the built-in "dup" function.
+3. `variable myvar` declares a global 16-bit value `myvar`. `: mydup myvar ! myvar @ myvar @ ;` declares a function "mydup" that writes the top of the data stack to this variable, then loads the value, then loads it again. This is equivalent to the built-in "dup" function.
 
 Read more about Forth languages with [Easy Forth by Nick Morgan](https://skilldrick.github.io/easyforth/).
 
