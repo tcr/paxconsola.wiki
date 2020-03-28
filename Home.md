@@ -30,7 +30,7 @@ Pax language is built to compile to a small set of opcodes that can be cross-com
 15. StoreTemp
 16. JumpAlways(u16)
 17. JumpIf0(block: u16)
-18. Call(method: u8)
+18. Call(function: u16)
 ```
 
 In addition to this list of Pax opcodes you can also convert programs into an even smaller set, MiniPax:
@@ -46,7 +46,7 @@ In addition to this list of Pax opcodes you can also convert programs into an ev
 8. Add
 9. Nand
 10. JumpIf0(addr: u16)
-11. Call(function: u8) *
+11. Call(function: u16) *
 ```
 
 <sub>* If `main` is fully inlined or invokes no functions, the `Call(function)` instruction can be omitted.</sub>
