@@ -26,24 +26,22 @@ In this programming environment, you have access to functions that control the t
 Pax language is built to compile to a small set of opcodes that can be cross-compiled to any platform. Here is the list:
 
 ```
-1. PushLiteral(u16)
-2. BranchTarget(block: u16)
-3. Load8
-4. Store8
-5. ReturnPop
-6. ReturnPush
-7. Add
-8. Nand
-9. Metadata(String)
-10. Load
-11. Store
-12. Exit
-13. Drop
-14. LoadTemp
-15. StoreTemp
-16. JumpAlways(u16)
-17. JumpIf0(block: u16)
-18. Call(function: u16)
+1. PushLiteral(value: u16)
+2. Load8
+3. Store8
+4. Load
+5. Store
+6. LoadTemp
+7. StoreTemp
+8. Drop
+9. ReturnPop
+10. ReturnPush
+11. Add
+12. Nand
+13. BranchTarget(block: u16)
+14. JumpAlways(u16)
+15. JumpIf0(block: u16)
+16. Call(function: u16)
 ```
 
 In addition to this list of Pax opcodes you can also convert programs into an even smaller set, MiniPax:
