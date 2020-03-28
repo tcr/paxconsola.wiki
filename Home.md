@@ -9,6 +9,8 @@ Pax Consola supports a Forth-like programming language "Pax" for writing game lo
 
 Read more about Forth languages with [Easy Forth by Nick Morgan](https://skilldrick.github.io/easyforth/).
 
+In this programming environment, you have access to functions that control the target game console. TODO: document `tiles`, `background`, and more.
+
 ## Opcodes
 
 Pax language is built to compile to a small set of opcodes that can be cross-compiled to any platform. Here is the list:
