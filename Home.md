@@ -39,6 +39,6 @@ In addition to this list of Pax opcodes you can also convert programs into an ev
 11. Call(function: u8) *
 ```
 
-<small>* If `main` is fully inlined or invokes no functions, the `Call(function)` instruction can be omitted.</small>
+<sub>* If `main` is fully inlined or invokes no functions, the `Call(function)` instruction can be omitted.</sub>
 
 This subset emulates the full Pax opcode set using additional opcodes, and is intended for bootstrapping or emulation on devices which can benefit from compressed opcode space.
