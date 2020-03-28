@@ -1,6 +1,6 @@
 ## Opcodes
 
-Pax Consola support a Forth-like programming language "Pax" for writing game logic in. This Forth is built to compile to a small set of opcodes that can be cross-compiled to any platform. Here is the list:
+Pax Consola support a Forth-like programming language "Pax" for writing game logic. This language is built to compile to a small set of opcodes that can be cross-compiled to any platform. Here is the list:
 
 ```
 1. PushLiteral(u16)
