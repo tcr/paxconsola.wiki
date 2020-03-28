@@ -1,6 +1,6 @@
-# Opcodes of Pax Consola
+## Opcodes
 
-Pax Consola support a Forth-like programming language PAX for writing game logic in. This Forth is built to compile to a small set of opcodes that can be cross-compiled to any platform. Here is the list:
+Pax Consola support a Forth-like programming language "Pax" for writing game logic in. This Forth is built to compile to a small set of opcodes that can be cross-compiled to any platform. Here is the list:
 
 ```
 1. PushLiteral(u16)
@@ -23,13 +23,12 @@ Pax Consola support a Forth-like programming language PAX for writing game logic
 18. JumpAlways(u16)
 ```
 
-In addition to this list of PAX opcodes you can also convert programs into an even smaller set, called MINIPAX:
-
+In addition to this list of Pax opcodes you can also convert programs into an even smaller set, MiniPax:
 
 ```
 1. PushLiteral(value: u16)
 2. JumpIf0(addr: u16)
-3. Call(method: u8)
+3. Call(function: u8) *
 4. Load8
 5. Store8
 6. Load
@@ -40,6 +39,6 @@ In addition to this list of PAX opcodes you can also convert programs into an ev
 11. Nand
 ```
 
-This subset emulates regular PAX opcodes using additional opcodes, and is intended for bootstrapping or emulation on devices which can benefit from a compressed opcode space.
+<small>* If `main` is fully inlined or invokes no functions, the `Call(function)` instruction can be omitted.</small>
 
-In addition to the above list, if `main` is fully inlined, the `Call(method)` instruction can be omitted, bringing the total opcodes to 10.
+This subset emulates the full Pax opcode set using additional opcodes, and is intended for bootstrapping or emulation on devices which can benefit from compressed opcode space.
