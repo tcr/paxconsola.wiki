@@ -1,6 +1,16 @@
-Pax Consola supports a Forth-like programming language "Pax" for writing game logic. It's a minimal AOT-compiled language that consists of a data stack, a return stack, and a memory-addressible space for variables.
+Pax Consola is a programming environment for retro consoles that can target multiple consoles with a single configuration.
+
+## Targets
+
+Pax Consola targets classic 8-bit and 16-bit consoles, as well as a native WebAssembly target for developing in the browser.
+
+* WebAssembly &mdash; Playable
+* Gameboy &mdash; Very slow
+* Commodore 64 &mdash; Mostly broken
 
 ## Programming Basics
+
+Pax Consola supports a Forth-like programming language "Pax" for writing game logic. It's a minimal AOT-compiled language that consists of a data stack, a return stack, and a memory-addressible space for variables.
 
 1. `4 6 +` pushes the values `4` and `6` to the data stack. The function `+` is called immediately, which pops the top two values to the data stack, and pushes their sum. The data stack is now `10`.
 2. `1 2 r> 3 + r<` pushes the values `1` and `2` to the data stack. We then pop the top of the data stack *to the return stack*. The return stack is an alternate stack that must always be reset by the end of a function. We then push the value `3` to the stack and perform `+`. The data stack is now `4`. We can finally pop the return stack, removing all items from it, and push the value to the data stack, which is now `4, 2`.
