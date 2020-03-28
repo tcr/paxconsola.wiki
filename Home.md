@@ -4,9 +4,9 @@ Pax Consola is a programming environment for retro consoles that can target mult
 
 Pax Consola targets classic 8-bit and 16-bit consoles, as well as a native WebAssembly target for developing in the browser.
 
-* WebAssembly &mdash; Playable
-* Gameboy &mdash; Very slow
-* Commodore 64 &mdash; Mostly broken
+* Browser (WebAssembly) &mdash; Playable
+* Gameboy (z80-like) &mdash; Very slow
+* Commodore 64 (6502-like) &mdash; Mostly broken
 
 ## Programming Basics
 
